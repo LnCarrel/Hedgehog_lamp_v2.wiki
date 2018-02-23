@@ -1,4 +1,4 @@
-Welcome to the Hedgehog_lamp_v2 wiki!
+Welcome to the Hedgehog_lamp wiki!
 
 # Hedgehog Lamp - Beta // design by [pied-de-biche.cc](http://pied-de-biche.cc), an open-source project !
 
@@ -11,7 +11,7 @@ Vous voulez la fabriquer ? Vous trouverez toutes les informations ci-dessous.
 Vous voulez uniquement la monter ? [Contactez-nous](mailto:info@lncarrel.ch).
 
 ## Matériel
-L'abat-jour de la lampe est en polypropilène, le pied et le crochet en bois. Vous trouverez [ici](https://github.com/LnCarrel/Hedgehog_lamp_v2/wiki/Matériel) la liste détaillée.
+L'abat-jour de la lampe est en polypropylène, le pied et le crochet en bois. Vous trouverez [ici](https://github.com/LnCarrel/Hedgehog_lamp_v2/wiki/Matériel) la liste détaillée.
 
 ## Notice de fabrication des éléments découpés
 Cette lampe est entièrement fabriquée à l'aide d'une découpeuse laser. Vous trouverez le fichier de découpe [ici](https://github.com/LnCarrel/Hedgehog_lamp_v2/blob/master/lasercut/decoupe.pdf).
