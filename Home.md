@@ -2,7 +2,7 @@ Welcome to the Hedgehog_lamp wiki!
 
 # Hedgehog Lamp - Beta // design by [pied-de-biche.cc](http://pied-de-biche.cc), an open-source project !
 
-![](https://github.com/LnCarrel/Hedgehog_lamp_v2/blob/master/images/ensemble.jpg)
+![](https://github.com/LnCarrel/Hedgehog_lamp_v2/blob/master/images/focusabatjour2.jpg)
 
 ## Informations
 La lampe "Hedgehog" est un objet à usage domestique disponible pour tous. Elle est entièrement réalisable sur une découpeuse laser.
